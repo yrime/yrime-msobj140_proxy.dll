@@ -1,0 +1,45 @@
+; msobj140_proxy.def - Forwarder exports for msobj140.dll
+;
+; All 32 exports (16 C++ decorated + 16 plain) are forwarded
+; to the original msobj140.dll via the linker.
+; The import library msobj140.lib resolves all symbols at link time.
+
+EXPORTS
+
+    ; === C++ decorated names (ordinals 1-16) ===
+
+    ?FCreate2@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEBD1KK@Z = msobj140.?FCreate2@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEBD1KK@Z
+    ?FCreate2W@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEBG1KK@Z = msobj140.?FCreate2W@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEBG1KK@Z
+    ?FCreate@Image@objf@@SA_NAEAV?$RefPtr@UImage@objf@@@@KPEBD@Z = msobj140.?FCreate@Image@objf@@SA_NAEAV?$RefPtr@UImage@objf@@@@KPEBD@Z
+    ?FCreate@Image@objf@@SA_NAEAV?$RefPtr@UImage@objf@@@@PEAEJK@Z = msobj140.?FCreate@Image@objf@@SA_NAEAV?$RefPtr@UImage@objf@@@@PEAEJK@Z
+    ?FCreate@Library@objf@@SA_NAEAV?$RefPtr@ULibrary@objf@@@@KPEBD@Z = msobj140.?FCreate@Library@objf@@SA_NAEAV?$RefPtr@ULibrary@objf@@@@KPEBD@Z
+    ?FCreate@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEBD1@Z = msobj140.?FCreate@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEBD1@Z
+    ?FCreateFromBytes@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEAEKPEBD2KK@Z = msobj140.?FCreateFromBytes@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEAEKPEBD2KK@Z
+    ?FCreateFromBytesW@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEAEKPEBG2KK@Z = msobj140.?FCreateFromBytesW@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEAEKPEBG2KK@Z
+    ?FCreateReader@IDebugSSectionReader@@SA_NPEAE_KPEAPEAV1@K@Z = msobj140.?FCreateReader@IDebugSSectionReader@@SA_NPEAE_KPEAPEAV1@K@Z
+    ?FCreateReader@IDebugSSectionReader@@SA_NPEAE_KPEAPEAV1@KPEAW4DSR_EC@@@Z = msobj140.?FCreateReader@IDebugSSectionReader@@SA_NPEAE_KPEAPEAV1@KPEAW4DSR_EC@@@Z
+    ?FCreateW@Image@objf@@SA_NAEAV?$RefPtr@UImage@objf@@@@KPEBG@Z = msobj140.?FCreateW@Image@objf@@SA_NAEAV?$RefPtr@UImage@objf@@@@KPEBG@Z
+    ?FCreateW@Library@objf@@SA_NAEAV?$RefPtr@ULibrary@objf@@@@KPEBG@Z = msobj140.?FCreateW@Library@objf@@SA_NAEAV?$RefPtr@ULibrary@objf@@@@KPEBG@Z
+    ?FCreateW@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEBG1@Z = msobj140.?FCreateW@ObjectCode@objf@@SA_NAEAV?$RefPtr@VObjectCode@objf@@@@KPEBG1@Z
+    ?FCreateWriter@IDebugSSectionWriter@@SA_N_NPEAPEAV1@K0@Z = msobj140.?FCreateWriter@IDebugSSectionWriter@@SA_N_NPEAPEAV1@K0@Z
+    ?get@FunctionSymbols@@SA_NAEAV?$RefPtr@VSection@objf@@@@PEAPEAU1@@Z = msobj140.?get@FunctionSymbols@@SA_NAEAV?$RefPtr@VSection@objf@@@@PEAPEAU1@@Z
+    ?get@FunctionSymbols@@SA_NPEBDPEAVObjectCode@objf@@PEAPEAU1@@Z = msobj140.?get@FunctionSymbols@@SA_NPEBDPEAVObjectCode@objf@@PEAPEAU1@@Z
+
+    ; === Plain names (ordinals 17-32) ===
+
+    ESVGet = msobj140.ESVGet
+    ESVNext = msobj140.ESVNext
+    ESVRelease = msobj140.ESVRelease
+    ESVReset = msobj140.ESVReset
+    FSGetEnumLocals = msobj140.FSGetEnumLocals
+    FSGetEnumParams = msobj140.FSGetEnumParams
+    FSGetFrameInfo = msobj140.FSGetFrameInfo
+    FSRelease = msobj140.FSRelease
+    FuncSymsGet = msobj140.FuncSymsGet
+    OCRelease = msobj140.OCRelease
+    ObjectCodeGet = msobj140.ObjectCodeGet
+    ObjectCodeGetW = msobj140.ObjectCodeGetW
+    SVName = msobj140.SVName
+    SVOffBP = msobj140.SVOffBP
+    SVRelease = msobj140.SVRelease
+    SVTypeIndex = msobj140.SVTypeIndex
